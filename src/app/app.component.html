@@ -1,0 +1,16 @@
+
+<igx-grid #grid1 [data]="data" [primaryKey]="'ProductID'" width="500px" height="500px" >
+  <igx-column field="ProductID" header="Product ID">
+  </igx-column>
+  <igx-column field="ReorderLevel" header="ReorderLever" dataType="number">
+  </igx-column>
+  <igx-column field="ProductName" header="ProductName" [dataType]="'string'">
+    <ng-template igxCell let-cell="cell">
+      <div class="product_name" [title]="cell.value">
+        {{cell.value}}
+      </div>
+    </ng-template>
+  </igx-column>
+</igx-grid>
+
+
